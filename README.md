@@ -18,8 +18,8 @@ Instead of judging everyone against one "average" face and voice, the system lea
 ## Setup (Windows, Python 3.11)
 
 ```powershell
-git clone https://github.com/alliethakur/phase2-emotion-v2.git
-cd phase2-emotion-v2
+git clone https://github.com/alliethakur/de-escalation-model.git
+cd de-escalation-model
 py -3.11 -m venv venv
 venv\Scripts\Activate.ps1
 pip install torch==2.5.1 torchvision==0.20.1 --extra-index-url https://download.pytorch.org/whl/cpu

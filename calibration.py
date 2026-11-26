@@ -72,7 +72,7 @@ def capture_baseline(neutral_frames):
 
 def extract_vocal_features(audio, sr=22050):
     f0, voiced_flag, voiced_probs = librosa.pyin(
-        audio, fmin=librosa.note_to_hz('C2'), fmax=librosa.note_to_hz('C7')
+        audio, fmin=librosa.note_to_hz('C2'), fmax=librosa.note_to_hz('C5')
     )
     f0_clean = f0[~np.isnan(f0)]
     pitch_mean = float(np.mean(f0_clean)) if len(f0_clean) > 0 else 0.0
